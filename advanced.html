@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Advanced Search</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body class = "body-google"> 
+        <div class = "navbar-div">
+            <ul class = "navbar-google">
+                <li class = "navbar-item-google-pic"><img src = "Google Icon.png" alt = "Google image Icon" display="inline-block" height="24px" width= "74px"></li>
+                <li class = "navbar-item-google"><a href= "index.html">Google</a></li>
+            </ul>
+        </div>
+
+        <div class = "title-div">
+            <h1 class = "adv-search">Advanced Search</h1>
+        </div>
+
+        <div class= "divider"></div>
+        
+        <div class = "whole-form-container">
+            <form action="https://google.com/search">
+            <div class = "form-container">
+                <div>
+                    <span class = "form-heading">Find pages with...</span>
+                    <span class = "top">To do this in the search box.</span>
+                </div>
+            </div> 
+            
+                <div class = "form-row">
+                    <label>all these words:</label>
+                    <input type = "text" name = "q" >
+                    <span class="instruction">Type the important words: tri-colour rat terrier</span>
+               </div>
+               <div class = "form-row">
+                    <label>this exact word or phrase:</label>
+                    <input type = "text" name = "as_epq">
+                    <span class="instruction">Put exact words in quotes: "rat terrier"</span>
+               </div>
+               
+               <div class = "form-row">
+                    <label>any of these words:</label>
+                    <input type = "text" name = "as_oq">
+                    <span class="instruction">Type OR between all the words you want: miniature OR standard</span>
+               </div>
+
+                <div class = "form-row">
+                    <label>none of these words:</label>
+                    <input type = "text" name = "as_eq">
+                    <span class="instruction">Put a minus sign just before words<br> that you don't want: -rodent, -"Jack Russell"
+</span>
+                </div>
+
+                <div class = "form-row">
+                    <label>number ranging from:</label>
+                    <input type = "text" name = "as_nlo" class = "small-input">
+                    <span>to</span>
+                    <input type = "text" name = "as_nhi" class = "small-input">
+                    <span class="instruction">Put two full stops between the numbers and add a unit of measurement:<br> 10..35 kg, £300..£500, 2010..2011r</span>
+                </div>
+
+                <div>
+                    <input type = "submit" value = "Advanced Search" class = "btn-adv-srch">
+                </div>
+        </form>
+        </div>
+    </body>
+</html>
